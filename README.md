@@ -231,5 +231,3 @@ sudo arp -s 192.6.84.1 <MAC_REAL_DEL_ROUTER>
 El ataque ARP MitM explota la ausencia de autenticación en el protocolo ARP para envenenar las tablas de caché y posicionarse como intermediario en las comunicaciones. La contramedida más efectiva es DAI combinado con DHCP Snooping, validando automáticamente todos los paquetes ARP contra una tabla de bindings legítima y descartando cualquier intento de envenenamiento en tiempo real.
 
 ---
-
-*Reymond Marte — 2025-0684*
